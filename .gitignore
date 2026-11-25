@@ -1,0 +1,20 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environments
+.env
+.venv
+env/
+venv/
+ENV/
+
+# Large binaries & training models
+models/*.joblib
+models/*.pt
+models/*.onnx
+
+# Data & outputs
+results.csv
+*.csv.cache
