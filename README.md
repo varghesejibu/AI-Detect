@@ -276,6 +276,12 @@ When running `--clip` on low-VRAM machines, keep `--clip-model ViT-B-16` (the de
 
 ---
 
+## 🙏 Attribution
+
+Based on the original [**Hannah-George/AiDetect**](https://github.com/Hannah-George/AiDetect) repository, with original commit history preserved. Additional UI modernization, dashboard features, fallback forensic engine, and documentation updates were contributed by [varghesejibu](https://github.com/varghesejibu).
+
+---
+
 ## 📜 License & Disclaimer
 
 This project is licensed under the **MIT License**.
